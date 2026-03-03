@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" title="Home" class="nav-item"><i class="fa-solid fa-house"></i></a>
+                <a href="#" title="Dashboard" class="nav-item active"><i class="fa-solid fa-window-restore"></i></a>
+                <a href="#" title="Result" class="nav-item"><i class="fa-solid fa-square-poll-horizontal"></i></a>
+
+            </nav>
+            <div class="logout">
+                <a href="#" class="nav-item"><i class="fa-solid fa-right-from-bracket"></i></a>
+            </div>
+            <div class="profile-mini">
+                <img src="icons/farm-dp.png" alt="Profile">
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h1>Dashboard</h1>
+                <div class="header-right">
+                    <button class="btn-about">About</button>
+                    <div class="profile-header">
+                        <img src="icons/farm-dp.png" alt="Profile">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Left Column: Inputs -->
+                <section class="card input-section">
+                    <h2>Crop Recommendation Inputs</h2><br>
+                    <form class="input-grid">
+              <div class="input-group">
+          <label><span class="dot"></span> N </label>
+         <input type="text" placeholder="Input range: (0-200)">
+                </div>
+                <div class="input-group">
+                       <label><span class="dot"></span> P </label>
+                  <input type="text" placeholder="Input range: (0-200)">
+             </div>
+                    <div class="input-group">
+                     <label><span class="dot"></span> K </label>
+                    <input type="text" placeholder="Input range: (0-200)">
+                    </div>
+                    <div class="input-group">
+                    <label><span class="dot"></span> Temperature </label>
+                 <input type="text" placeholder="Input range: (5-45) °C">
+                    </div>
+                 <div class="input-group">
+                     <label><span class="dot"></span> Humidity </label>
+                     <input type="text" placeholder="Input range: (10-100) %">
+                    </div>
+                    <div class="input-group">
+                     <label><span class="dot"></span> pH </label>
+                     <input type="text" placeholder="pH range: (3-9)">
+                         </div>
+
+                    <div class="input-group">
+                             <div class="select">
+                             <label><span class="dot"></span> Rainfall </label>
+                      <input type="text" placeholder="Input range: (50-600) cm">
+                      </div>
+                             </div>
+                           </form>
+
+                    <button class="btn-run full-width">Run</button><br><br>
+
+                    <p>
+
+                        <b>Nitrogen (N):</b> Helps plants grow strong and green. It affects leaf and stem growth.<br>
+
+                        <b>Phosphorus (P):</b> Supports root development and helps crops mature properly.<br>
+
+                        <b>Potassium (K):</b>Improves plant health, disease resistance, and overall crop quality.<br>
+
+                        <b>pH Level :</b> Shows how acidic or alkaline the soil is. Different crops grow better in
+                        different pH ranges.<br>
+
+                        <b>Rainfall :</b> The amount of water your field receives. It affects how well crops can
+                        grow.<br>
+
+                        <b>Temperature :</b> The heat level in your area. Some crops prefer cool climates, others need
+                        warmer conditions.<br>
+
+                        <b>Humidity :</b> The moisture in the air. It influences plant growth and disease risk.<br>
+
+
+
+
+
+
+
+                    </p>
+
+
+
+
+                </section>
+
+                <!-- Right Column: Tasks & Fields -->
+                <div class="right-column">
+                    <!-- Upcoming Tasks Section -->
+                    <div class="section-header">
+                        <h3>About Models</h3>
+                        <a href="#" class="see-all">See all</a>
+                    </div>
+
+                    <div class="tasks-grid">
+                        <div class="task-column">
+                            <div class="card task-card green-accent">
+                                <div class="task-icon"><i class="fa-solid fa-seedling"></i></div>
+                                <div class="task-info">
+                                    <h4>Crop Recommendation: Random Forest</h4>
+                                    <p>
+                                        <b>Inputs:</b> Soil nutrients (N, P, K), pH, rainfall, temperature,
+                                        humidity.<br>
+                                        <b> What it does:</b> Matches your soil and climate with the most suitable
+                                        crops.<br>
+                                        <b>Trained on</b>: Crop–soil data showing which crops grow best in different
+                                        conditions.<br><br>
+                                    </p>
+                                    <a href="https://www.ibm.com/think/topics/random-forest"><button class="btn-run-small">Learn More</button></a>
+                                </div>
+                            </div>
+                            <div class="card task-card beige-accent">
+                                <div class="task-icon"><i class="fa-duotone fa-solid fa-indian-rupee-sign"></i></div>
+                                <div class="task-info">
+                                    <h4>Price Prediction: SARIMA</h4>
+
+                                    <p>
+                                        <b>What it does:</b> Shows price trends and predicts how the market may
+                                        change.<br>
+                                        <b>Trained on:</b> Multi-year price records (2020–2025) to learn seasonal
+                                        patterns.<br><br>
+
+                                    </p>
+                                    <a href="https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average"><button class="btn-run-small">Learn More</button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Calendar -->
+                        <div class="card calendar-card">
+                            <div class="calendar-header">
+                                <span id="current-month-year">May 2023</span>
+                                <div class="calendar-nav">
+                                    <i class="fa-solid fa-chevron-left" id="prev-month"></i>
+                                    <i class="fa-solid fa-chevron-right" id="next-month"></i>
+                                </div>
+                            </div>
+                            <div class="calendar-grid" id="calendar-days">
+                                <!-- Days injected by JS -->
+                            </div>
+                            <div class="time-display" id="clock">12:00 PM</div>
+                        </div>
+                    </div>
+
+                    <!-- Fields Section -->
+                    <div class="section-header">
+                        <h3>Fields</h3>
+                        <div class="nav-arrows">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+                    </div>
+
+                    <div class="fields-grid">
+                        <!-- Weather Card -->
+                        <div class="card weather-card">
+                            <h3>Current Weather</h3>
+                            <div class="weather-main">
+                                <i class="fa-solid fa-cloud-sun weather-icon-large"></i>
+                                <div class="temp-display">24°C</div>
+                            </div>
+                            <div class="weather-details">
+                                <span><i class="fa-solid fa-wind"></i> 16 km/h</span>
+                                <span><i class="fa-solid fa-droplet"></i> 44%</span>
+                            </div>
+                            <div class="location-select">
+                                <select id="district-select">
+                                    <option value="" disabled selected>Select location</option>
+                                    <!-- Options injected by JS -->
+                                </select>
+                                <i class="fa-solid fa-map"></i>
+                            </div>
+                        </div>
+
+                        <!-- Price Graph Card -->
+                        <div class="card graph-card">
+                            <h3>Price Graph (Per Quintal)</h3><br>
+                            <div class="chart-container">
+                                <canvas id="priceChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="final">
+                <div class="footerclass">
+                    <p>Copyright © 2025 All rights reserved <br>made by yk
+
+
+                    </p>
+                </div>
+            </div>
+
+
+    </div>
+
+
+
+
+    </main>
+    </div>
+
+    <!-- Prediction Loading Modal -->
+    <div id="predictionModal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <!-- Loading State -->
+            <div id="modalLoading" class="modal-state">
+                <div class="spinner"></div>
+                <h3>Processing Soil & Market Data</h3>
+                <p>Running Random Forest inference...</p>
+            </div>
+
+            <!-- Result State -->
+            <div id="modalResult" class="modal-state hidden" style="width: 100%;">
+
+                <h3>Prediction Results</h3>
+
+                <!-- Toggle Switch -->
+                <div class="toggle-container mt-15">
+                    <span class="toggle-label" id="labelSoil">Soil Match</span>
+                    <label class="switch">
+                        <input type="checkbox" id="sortToggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="toggle-label" id="labelMarket">Market Profit</span>
+                </div>
+
+                <div class="modal-body-split">
+                    <!-- Left Column: Primary Result Highlight -->
+                    <div class="modal-left-col">
+                        <div class="result-highlight improved-highlight">
+                            <img src="" alt="Crop Image" id="resultCropImage" class="crop-result-image">
+
+                            <div class="crop-details">
+                                <h2 id="resultCropName">Crop Name</h2>
+
+                                <div class="score-row">
+                                    <div class="score-pill">
+                                        <i class="fa-solid fa-bullseye"></i> <span id="resultSuitability">0%
+                                            Match</span>
+                                    </div>
+                                    <div class="trend-indicator-small" id="trendIndicator">
+                                        <i class="fa-solid fa-minus stable-icon" id="trendIcon"></i>
+                                        <span id="resultMarketPercent">0%</span>
+                                    </div>
+                                </div>
+
+                                <p class="crop-desc-text" id="resultDescription">
+                                    Loading description...
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Runner up list -->
+                    <div class="modal-right-col">
+                        <div class="runner-up-section">
+                            <h4>Other Potentials</h4>
+
+                            <div class="list-header">
+                                <span class="lh-crop">Crop</span>
+                                <span class="lh-stats">
+                                    <span>Suitability</span>
+                                    <span>Market Trend</span>
+                                </span>
+                            </div>
+
+                            <ul class="runner-up-list" id="runnerUpList">
+                                <!-- Javascript will inject list items here -->
+                            </ul>
+
+                            <!-- Explanatory Text -->
+                            <div class="info-box">
+                                <strong>Suitability Match %:</strong> How well the crop suits your soil analysis.<br>
+                                <strong>Market Trend:</strong> The projected price trajectory.<br>
+                                <strong>Suitability Score:</strong> The calculated Market Profit adjusted ranking.<br><br>
+                                <strong><span class="iconumstable"><i class="fa-solid fa-chart-line fa-lg"></i></span></strong> : Market is up but not stable <br>
+                                <strong><span class="iconup"><i class="fa-solid fa-arrow-up fa-lg"></i></span></strong> : Market is most likely to go up 
+                            </div>
+
+                            <!-- Moved Action Button here -->
+                            <div style="display: flex; justify-content: center; width: 100%;">
+                                <button class="btn-run full-width mt-15" id="btnAcknowledge"
+                                    style="max-width: 250px; margin-top: 15px;">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Error State -->
+            <div id="modalError" class="modal-state hidden">
+
+                <div class="crop-icon-wrapper error-icon mt-15">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+                <h3 class="mt-15">Validation Failed</h3>
+                <p class="result-description mt-15" id="errorDescription" style="color: #dc3545; font-weight: 500;">
+                    Please check your inputs and try again.
+                </p>
+                <button class="btn-run full-width mt-15" id="btnAcknowledgeError"
+                    style="background-color: #dc3545;">Dismiss</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>
