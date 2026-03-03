@@ -131,7 +131,9 @@ def predict():
             
             # Formula: final_score = suitability * (1 + market_percent / 100)
             # final_score = suitability_score * (1 + market_percent / 100)
-            final_score = (0.75 * suitability_score) + (0.2 * (market_percent * 5))
+            final_score = (0.75 * suitability_score) + (0.5 * (market_percent * 5))
+
+            
             
             results.append({
                 "crop": crop_name,
